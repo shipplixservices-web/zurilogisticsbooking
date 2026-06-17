@@ -1,0 +1,6 @@
+{
+  "name": "Zuri Logistics Shipment Booking",
+  "description": "A modern, conversational shipment booking experience for Zuri Logistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
